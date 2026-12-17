@@ -636,7 +636,7 @@
 
                             <div class="p-6 sm:p-7 relative">
                                 <div id="ta-slides-container">
-                                    <!-- 1. Guide29322917180 (Apr 29, 2026) - screenshot had no profile pic visible -->
+                                    <!-- 1. Guide29322917180 (Apr 29, 2026) -->
                                     <div class="ta-review-slide block">
                                         <div class="flex items-center space-x-3 mb-4">
                                             <div>
@@ -1397,22 +1397,26 @@
                             </div>
                             <p class="text-sm text-blue-200 mb-6">Fill in your trip details below to send an instant booking request directly via WhatsApp or Email.</p>
 
-                            <form id="trip-booking-form" class="space-y-4">
+                            <form id="trip-booking-form" action="https://formsubmit.co/travelwithpulasthi@gmail.com" method="POST" class="space-y-4">
+                                <input type="hidden" name="_subject" value="New Sri Lanka Trip Inquiry & Booking Request">
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_template" value="table">
+
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                     <div>
                                         <label for="bk-name" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Your Name *</label>
-                                        <input type="text" id="bk-name" name="name" required placeholder="e.g. John Smith" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
+                                        <input type="text" id="bk-name" name="Name" required placeholder="e.g. John Smith" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
                                     </div>
                                     <div>
                                         <label for="bk-date" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Travel Date *</label>
-                                        <input type="date" id="bk-date" name="date" required class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white focus:outline-none focus:border-yellow-400 text-sm">
+                                        <input type="date" id="bk-date" name="Travel_Date" required class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white focus:outline-none focus:border-yellow-400 text-sm">
                                     </div>
                                 </div>
 
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                     <div>
                                         <label for="bk-service" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Service / Vehicle</label>
-                                        <select id="bk-service" name="service" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white focus:outline-none focus:border-yellow-400 text-sm">
+                                        <select id="bk-service" name="Service_Vehicle" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white focus:outline-none focus:border-yellow-400 text-sm">
                                             <option value="24/7 Airport Pickup / Drop-off">24/7 Airport Pickup / Drop-off</option>
                                             <option value="Custom Multi-Day Island Tour">Custom Multi-Day Island Tour</option>
                                             <option value="Cultural Triangle & Sigiriya Tour">Cultural Triangle &amp; Sigiriya Tour</option>
@@ -1428,24 +1432,24 @@
                                     </div>
                                     <div>
                                         <label for="bk-guests" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Passengers</label>
-                                        <input type="text" id="bk-guests" name="guests" placeholder="e.g. 2 Adults, 1 Child" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
+                                        <input type="text" id="bk-guests" name="Passengers" placeholder="e.g. 2 Adults, 1 Child" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
                                     </div>
                                 </div>
 
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                     <div>
                                         <label for="bk-pickup" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Pickup Location</label>
-                                        <input type="text" id="bk-pickup" name="pickup" placeholder="e.g. Colombo Airport (CMB)" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
+                                        <input type="text" id="bk-pickup" name="Pickup_Location" placeholder="e.g. Colombo Airport (CMB)" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
                                     </div>
                                     <div>
                                         <label for="bk-dropoff" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Destination / Route</label>
-                                        <input type="text" id="bk-dropoff" name="dropoff" placeholder="e.g. Sigiriya, Kandy, Ella, Galle" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
+                                        <input type="text" id="bk-dropoff" name="Destination_Route" placeholder="e.g. Sigiriya, Kandy, Ella, Galle" class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm">
                                     </div>
                                 </div>
 
                                 <div>
                                     <label for="bk-notes" class="block text-xs font-bold uppercase tracking-wider text-blue-200 mb-1.5">Additional Details / Questions</label>
-                                    <textarea id="bk-notes" name="notes" rows="4" placeholder="Tell us about your flight time, luggage, or places you would like to visit..." class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm"></textarea>
+                                    <textarea id="bk-notes" name="Additional_Notes" rows="4" placeholder="Tell us about your flight time, luggage, or places you would like to visit..." class="w-full px-4 py-3 rounded-xl bg-[#040a21] border border-blue-500/40 text-white placeholder-blue-400/50 focus:outline-none focus:border-yellow-400 text-sm"></textarea>
                                 </div>
 
                                 <div class="pt-3 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -1769,8 +1773,8 @@
                     });
                 }
 
-                if (bkEmailBtn) {
-                    bkEmailBtn.addEventListener('click', () => {
+                if (bkEmailBtn && tripForm) {
+                    bkEmailBtn.addEventListener('click', async () => {
                         const name = (document.getElementById('bk-name')?.value || '').trim();
                         const date = (document.getElementById('bk-date')?.value || '').trim();
 
@@ -1783,14 +1787,45 @@
                             return;
                         }
 
-                        const subject = encodeURIComponent(`New Sri Lanka Trip Inquiry from ${name}`);
-                        const body = encodeURIComponent(buildBookingMessage());
-                        window.location.href = `mailto:travelwithpulasthi@gmail.com?subject=${subject}&body=${body}`;
+                        try {
+                            bkEmailBtn.disabled = true;
+                            if (bkStatusMsg) {
+                                bkStatusMsg.className = 'mt-3 p-3.5 rounded-xl text-sm font-medium text-center bg-blue-500/20 border border-blue-400/50 text-blue-100';
+                                bkStatusMsg.textContent = 'Sending your inquiry to travelwithpulasthi@gmail.com...';
+                                bkStatusMsg.classList.remove('hidden');
+                            }
 
-                        if (bkStatusMsg) {
-                            bkStatusMsg.className = 'mt-3 p-3.5 rounded-xl text-sm font-semibold text-center bg-emerald-500/20 border border-emerald-400/50 text-emerald-200';
-                            bkStatusMsg.textContent = 'Submitted';
-                            bkStatusMsg.classList.remove('hidden');
+                            const formData = new FormData(tripForm);
+                            const payload = Object.fromEntries(formData.entries());
+
+                            const response = await fetch('https://formsubmit.co/ajax/travelwithpulasthi@gmail.com', {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                    'Accept': 'application/json'
+                                },
+                                body: JSON.stringify(payload)
+                            });
+
+                            if (response.ok) {
+                                if (bkStatusMsg) {
+                                    bkStatusMsg.className = 'mt-3 p-3.5 rounded-xl text-sm font-semibold text-center bg-emerald-500/20 border border-emerald-400/50 text-emerald-200';
+                                    bkStatusMsg.textContent = 'Sent! Your trip inquiry has been emailed to travelwithpulasthi@gmail.com.';
+                                    bkStatusMsg.classList.remove('hidden');
+                                }
+                                tripForm.reset();
+                            } else {
+                                throw new Error('FormSubmit AJAX response not OK');
+                            }
+                        } catch (submitErr) {
+                            console.error('Email submit error:', submitErr);
+                            if (bkStatusMsg) {
+                                bkStatusMsg.className = 'mt-3 p-3.5 rounded-xl text-sm font-medium text-center bg-yellow-500/20 border border-yellow-400/50 text-yellow-200';
+                                bkStatusMsg.textContent = 'Could not send directly. Please try WhatsApp or email travelwithpulasthi@gmail.com.';
+                                bkStatusMsg.classList.remove('hidden');
+                            }
+                        } finally {
+                            bkEmailBtn.disabled = false;
                         }
                     });
                 }
